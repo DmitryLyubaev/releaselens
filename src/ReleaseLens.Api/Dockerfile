@@ -24,7 +24,7 @@ RUN curl -sSL -o model.onnx     https://huggingface.co/BAAI/bge-small-en-v1.5/re
     curl -sSL -o vocab.txt      https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/vocab.txt && \
     curl -sSL -o config.json    https://huggingface.co/BAAI/bge-small-en-v1.5/resolve/main/config.json
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS final
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS final
 WORKDIR /app
 
 # Non-root. Container Apps does not require it; running as root anyway is a choice nobody
